@@ -1,0 +1,4 @@
+Try diagonalizing the even parity sector and the odd parity sector separately.
+ Black Holes and Random Matrices page 14. Main point summarized here in Appendix A, page 46.
+Meet in July 2nd but email him beforehand. More details LaTeX in openleaf
+
