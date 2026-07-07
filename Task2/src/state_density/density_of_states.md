@@ -6,7 +6,7 @@ We will find the density of states like the paper [*] does so in Appendix H.4
 
 ## Procedure
 
-1. Set up a binary dense SYK model and calculate the Hamiltonian matrix representing the model
+1. Set up an SYK model and calculate the Hamiltonian matrix representing the model
 2. Separate the even and odd parity sectors
 3. Calculate the eigenvalues for the even parity sector and the odd parity sector respectively
 4. Repeat steps 1,2,3 multiple times and to collect the eigenvalues for the even and odd parity sectors multiple times.
@@ -32,5 +32,5 @@ The code for the implementation can be found in `./state_den.py`
 
 ## Reference
 
-[*] Cotler, Jordan S., Guy Gur-Ari, Masanori Hanada, Joseph Polchinski, Phil Saad, Stephen H. Shenker, Douglas Stanford, Alexandre Streicher, and Masaki Tezuka. "Black holes and random matrices." Journal of High Energy Physics 2017, no. 5 (2017): 1-54.
+[*] Cotler, Jordan S., Guy Gur-Ari, Masanori Hanada, Joseph Polchinski, Phil Saad, Stephen H. Shenker, Douglas Stanford, Alexandre Streicher, and Masaki Tezuka. _Black holes and random matrices._ Journal of High Energy Physics 2017, no. 5 (2017): 1-54.
 [arXiv preprint](https://arxiv.org/pdf/1611.04650)

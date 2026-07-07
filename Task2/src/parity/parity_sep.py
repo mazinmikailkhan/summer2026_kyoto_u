@@ -48,6 +48,7 @@ def separate_parity_sectors(H, N):
     For every position (i, j) in the new matrix,
     We take the value from the old matrix at position (new_order[i], new_order[j]).
     '''
+    
     for i in range(D):
         for j in range(D):
             H_prime[i][j] = H[new_order[i]][new_order[j]]

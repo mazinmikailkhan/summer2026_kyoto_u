@@ -1,6 +1,6 @@
 # Parity
 
-The following information is taken from the research paper refernced below [*]
+The following information is taken from the research paper referenced below [*]
 
 ## Dirac Fermions
 
@@ -16,7 +16,7 @@ When each combination of four majorana fermions is considered, the number of dir
 
 ## Hidden structure in the SYK Hamiltonian
 
-The `build_binary_dense_syk.py` file builds a Hamiltonian that represents a dense SYK model. It constructs a matrix $H$ that is the hamiltonian representing the energy state of the entire SYK model. However, the SYK model has an even parity sector and an odd parity sector, and the basis of the matrix $H$ can be rearranged such that it has the block diagonal form:
+The `syk_builder.py` file builds a Hamiltonian that represents an SYK model. It constructs a matrix $H$ that is the hamiltonian representing the energy state of the entire SYK model. However, the SYK model has an even parity sector and an odd parity sector, and the basis of the matrix $H$ can be rearranged such that it has the block diagonal form:
 
 $$
 H =
@@ -97,5 +97,5 @@ The algorithm is implemented in `./parity_sep.py`. See `/parity/README.md` to kn
 
 ## Reference
 
-[*] Cotler, Jordan S., Guy Gur-Ari, Masanori Hanada, Joseph Polchinski, Phil Saad, Stephen H. Shenker, Douglas Stanford, Alexandre Streicher, and Masaki Tezuka. "Black holes and random matrices." Journal of High Energy Physics 2017, no. 5 (2017): 1-54.
+[*] Cotler, Jordan S., Guy Gur-Ari, Masanori Hanada, Joseph Polchinski, Phil Saad, Stephen H. Shenker, Douglas Stanford, Alexandre Streicher, and Masaki Tezuka. _Black holes and random matrices._ Journal of High Energy Physics 2017, no. 5 (2017): 1-54.
 [arXiv preprint](https://arxiv.org/pdf/1611.04650)

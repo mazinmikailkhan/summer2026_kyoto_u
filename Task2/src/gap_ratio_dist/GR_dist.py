@@ -31,9 +31,7 @@ def gap_ratio_plot(eigen_even, eigen_odd):
 
     # Histogram bins
     bins = np.linspace(0, 1, 40)
-
     plt.figure(figsize=(8, 5))
-
     # Plot normalized histograms
     plt.hist(
         r_even,
@@ -52,4 +50,7 @@ def gap_ratio_plot(eigen_even, eigen_odd):
         linewidth=2,
         label='Odd parity'
     )
+    plt.xlabel("Gap ratio $r$")
+    plt.ylabel("$P(r)$")
+    plt.legend()
     plt.show()

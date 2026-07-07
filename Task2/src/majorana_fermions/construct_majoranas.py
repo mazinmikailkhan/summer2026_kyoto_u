@@ -1,7 +1,4 @@
 import numpy as np
-import scipy.linalg as la
-import itertools
-import random
 
 def construct_majoranas(N):
     assert N % 2 == 0, "N must be even!"
@@ -19,7 +16,7 @@ def construct_majoranas(N):
     """
     TODO: Read the formulas of /mahorana_fermions/README.md to fully understand the formulas 
     involved in the Jordan-Wigner transformation to generate the matrices representing 
-    the mahorana fermions. For now, assume the following while loop is correct if test.py generates
+    the mahorana fermions. For now, assume the following for loop is correct if test.py generates
     an output of a valid format. 
 
     As of 23rd June 2026, construct_majorana function in construct_mahorana.py is generating 8x8 

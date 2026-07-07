@@ -33,7 +33,7 @@ Here, $N_{TOTAL} = \binom{N}{4}$ and $C_{N,p}$ is a constant needed to adjust th
 
 $C_{N,p} = \frac{1}{\sqrt{N}}$
 
-Unlike the binary sparse SYK model [1], we will be using $N = K_{cpl}$ in that constant since we are using a dense model and not a sparse model.
+Unlike the binary sparse SYK model [1], we will be using $K_{cpl} = \binom{N}{4}$ in that constant since we are using a dense model and not a sparse model.
 
 ## Diagonalization
 

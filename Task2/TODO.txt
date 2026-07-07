@@ -1,4 +1,6 @@
-Try diagonalizing the even parity sector and the odd parity sector separately.
- Black Holes and Random Matrices page 14. Main point summarized here in Appendix A, page 46.
-Meet in July 2nd but email him beforehand. More details LaTeX in openleaf
+Read: Probing the Hierarchy of Genuine Multipartite
+Entanglement with Generalized Latent Entropy
+
+Advanced Questions
+When or where SYK models have holographic duals. Whether or not SYK models are truly holographic duals of quantum black holes. Whether they can be distinguished from random vectors.
 
